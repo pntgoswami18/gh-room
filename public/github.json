@@ -2,11 +2,11 @@
   "profile": {
     "name": "Punit Goswami",
     "login": "pntgoswami18",
-    "bio": "Senior Software Engineer in Test at @team-flobiz ",
+    "bio": "Lead SDET | Senior Software Test Engineer at @team-flobiz | Mobile & web test automation",
     "avatarUrl": "https://avatars.githubusercontent.com/u/30404506?v=4",
     "url": "https://github.com/pntgoswami18",
-    "website": null,
-    "location": "New Delhi",
+    "website": "https://curiositas.in",
+    "location": "India",
     "company": "FloBiz",
     "followers": 1,
     "following": 2,
@@ -287,7 +287,7 @@
     }
   ],
   "calendar": {
-    "total": 1775,
+    "total": 1776,
     "weeks": [
       [
         {
@@ -1868,10 +1868,14 @@
         },
         {
           "d": "2026-12-03",
+          "c": 1
+        },
+        {
+          "d": "2026-12-04",
           "c": 0
         }
       ]
     ]
   },
-  "fetchedAt": "2026-12-02T21:51:48.948Z"
+  "fetchedAt": "2026-12-04T01:19:27.784Z"
 }
